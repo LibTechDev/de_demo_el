@@ -11,15 +11,13 @@ agate==1.7.1
     #   dbt-core
 annotated-types==0.6.0
     # via pydantic
-appdirs==1.4.4
-    # via sqlfluff
 attrs==23.2.0
     # via
     #   jsonschema
     #   referencing
 babel==2.14.0
     # via agate
-certifi==2024.2.2
+certifi==2026.10.18
     # via requests
 chardet==5.2.0
     # via
@@ -74,17 +72,15 @@ duckdb==1.2.0
     # via
     #   dbt-duckdb
     #   duckcli
-idna==3.6
+idna==3.15
     # via requests
 importlib-metadata==6.11.0
     # via dbt-semantic-interfaces
-iniconfig==2.0.0
-    # via pytest
 isodate==0.6.1
     # via
     #   agate
     #   dbt-common
-jinja2==3.1.3
+jinja2==3.1.6
     # via
     #   dbt-common
     #   dbt-core
@@ -108,16 +104,14 @@ mashumaro[msgpack]==3.12
     #   dbt-core
 more-itertools==10.2.0
     # via dbt-semantic-interfaces
-msgpack==1.0.8
+msgpack==1.2.3
     # via mashumaro
 networkx==3.1
     # via dbt-core
 ordered-set==4.1.0
     # via deepdiff
 packaging==24.0
-    # via
-    #   dbt-core
-    #   pytest
+    # via dbt-core
 parsedatetime==2.6
     # via agate
 pathspec==0.11.2
@@ -125,13 +119,13 @@ pathspec==0.11.2
     #   dbt-common
     #   dbt-core
     #   sqlfluff
-pluggy==1.4.0
-    # via
-    #   diff-cover
-    #   pytest
+platformdirs==4.16.0
+    # via sqlfluff
+pluggy==1.7.0
+    # via diff-cover
 prompt-toolkit==3.0.50
     # via duckcli
-protobuf==5.29.4
+protobuf==5.29.6
     # via
     #   dbt-adapters
     #   dbt-common
@@ -140,13 +134,11 @@ pydantic==2.6.3
     # via dbt-semantic-interfaces
 pydantic-core==2.16.3
     # via pydantic
-pygments==2.17.2
+pygments==2.20.0
     # via
     #   cli-helpers
     #   diff-cover
     #   duckcli
-pytest==8.1.1
-    # via sqlfluff
 python-dateutil==2.9.0.post0
     # via
     #   dbt-common
@@ -170,7 +162,7 @@ referencing==0.33.0
     #   jsonschema-specifications
 regex==2023.12.25
     # via sqlfluff
-requests==2.31.0
+requests==2.33.0
     # via
     #   dbt-common
     #   dbt-core
@@ -185,7 +177,7 @@ six==1.16.0
     #   python-dateutil
 snowplow-tracker==1.1.0
     # via dbt-core
-sqlfluff==2.3.5
+sqlfluff==4.2.0
     # via -r requirements.in
 sqlparse==0.5.0
     # via
@@ -197,7 +189,7 @@ tblib==3.0.0
     # via sqlfluff
 text-unidecode==1.3
     # via python-slugify
-tqdm==4.66.2
+tqdm==4.66.3
     # via sqlfluff
 typing-extensions==4.10.0
     # via
@@ -209,12 +201,11 @@ typing-extensions==4.10.0
     #   pydantic
     #   pydantic-core
     #   snowplow-tracker
-    #   sqlfluff
-urllib3==1.26.18
+urllib3==2.8.0
     # via requests
 wcwidth==0.2.13
     # via
     #   prompt-toolkit
     #   tabulate
-zipp==3.17.0
+zipp==3.19.1
     # via importlib-metadata
